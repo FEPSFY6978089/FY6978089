@@ -19,10 +19,6 @@
     tr:nth-child(even) {
       background-color: #dddddd;
     }
-    p {
-      max-width: 950px;
-      line-height: 1.6;
-    }
   </style>
 </head>
 
@@ -35,7 +31,6 @@
   <h2 style="font-family:calibri;"><b>From Emulation to Native Execution: How AI Coding Agents Accelerate Console-to-PC Game Recompilation</b></h2>
   <hr>
 
-  <!-- Table of Contents -->
   <table style="width: 45%;">
     <tr>
       <th><h3>Table of contents</h3></th>
@@ -52,7 +47,6 @@
 
   <hr>
 
-  <!-- Abstract (Excluded from Word Count) -->
   <h3 id="Abstract">Abstract</h3>
   <p>
     Bringing console-exclusive video games to personal computers (PCs) has historically required years of manual reverse engineering or resource-heavy hardware emulation. However, recent improvements in Large Language Models (LLMs) and coding agents have sped up two alternative methods: matching decompilation and static recompilation. This article looks at how AI translates compiled console machine code into readable C/C++ source code and native Windows compatibility layers. By comparing recent attempts to port <i>Grand Theft Auto VI</i> using Claude with community recompilation projects for titles such as <i>Mario Kart: World</i> and <i>Sonic Advance 3</i>, this review evaluates the hardware limitations of modern graphics pipelines and unified memory. Finally, it considers the copyright and legal issues that occur when AI makes unofficial software porting much easier to carry out.
@@ -60,7 +54,6 @@
 
   <hr>
 
-  <!-- Main Article Body (Counted by Word Count Script) -->
   <div id="MainArticle_InText">
 
     <h3 id="Introduction">1. Introduction: Getting Console Games onto PC</h3>
@@ -127,7 +120,6 @@
     <p><b>Figure 1: Comparison of Runtime Efficiency and AI Automation Across Porting Methods</b></p>
   </div>
 
-  <!-- Interactive Google Chart (Lab H3) -->
   <div id="chart_div" style="width: 750px; height: 360px;"></div>
   <script type="text/javascript">
     google.charts.load('current', { 'packages': ['corechart'] });
@@ -146,7 +138,6 @@
         title: 'Runtime Efficiency vs. AI Automation Potential by Porting Approach',
         hAxis: { title: 'Porting Approach' },
         vAxis: { title: 'Relative Score (0-100)', minValue: 0, maxValue: 100 },
-        colors: ['#3366cc', '#dc3912'],
         legend: { position: 'bottom' }
       };
 
@@ -157,14 +148,12 @@
 
   <hr>
 
-  <!-- Presentation Video (Lab H4) -->
   <h3 id="Presentation">Conference Presentation</h3>
   <video src="ENG0018 Presentation.mp4" width="800" height="450" controls>
   </video>
 
   <hr>
 
-  <!-- References -->
   <h3 id="References">References</h3>
   <p id="ref-36kr">36Kr (2026) <i>Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Future of Game Development?</i> Available at: <a href="https://eu.36kr.com/en/p/4096557646288513">https://eu.36kr.com/en/p/4096557646288513</a> (Accessed: 5 December 2026).</p>
   <p id="ref-goremy">Goremy AI (2026) <i>Is There a GTA 6 PC Port? How Fans Are Using AI to Build One.</i> Available at: <a href="https://goremy.ai/blog/articles/gta-6-pc-port-ai-leak-take-two-takedowns">https://goremy.ai/blog/articles/gta-6-pc-port-ai-leak-take-two-takedowns</a> (Accessed: 5 December 2026).</p>
@@ -174,12 +163,9 @@
 
   <hr>
 
-  <!-- Word Count and Timestamp Scripts (Lab H3) -->
   <p id="totalWordCount"></p>
   <div id="last-updated">Loading last update time...</div>
-  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
-    Verify Last Modified Time
-  </button>
+  <button onclick="verifyLastUpdatedTime()">Verify Last Modified Time</button>
 
   <script>
     function displayWordCount(sectionId) {
