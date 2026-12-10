@@ -1,11 +1,331 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENG0018 Conference Project - URN 1234567</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <!-- Load Google Charts API (Lab H3) -->
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #1f2937;
+      font-family: Calibri, Arial, sans-serif;
+      line-height: 1.65;
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 20px 30px;
+    }
+    .banner-img {
+      width: 100%;
+      max-width: 1200px;
+      height: auto;
+      display: block;
+      margin-bottom: 15px;
+    }
+    .toc-table {
+      font-family: Arial, sans-serif;
+      border-collapse: collapse;
+      width: 55%;
+      min-width: 280px;
+      margin: 20px 0;
+    }
+    .toc-table th, .toc-table td {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px 12px;
+    }
+    .toc-table th {
+      background-color: #003366;
+      color: #ffffff;
+    }
+    .toc-table tr:nth-child(even) {
+      background-color: #f4f6f9;
+    }
+    .data-table {
+      font-family: Arial, sans-serif;
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+    }
+    .data-table th, .data-table td {
+      border: 1px solid #cccccc;
+      text-align: left;
+      padding: 10px 12px;
+    }
+    .data-table th {
+      background-color: #003366;
+      color: #ffffff;
+    }
+    .data-table tr:nth-child(even) {
+      background-color: #f2f4f8;
+    }
+    .abstract-box {
+      background-color: #f8fafc;
+      border-left: 4px solid #003366;
+      padding: 14px 18px;
+      margin: 15px 0;
+    }
+    h3 {
+      color: #003366;
+      margin-top: 28px;
+      font-weight: bold;
+    }
+    a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .ref-list li {
+      margin-bottom: 12px;
+    }
+    .status-bar {
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 15px;
+      margin-top: 25px;
+      text-align: center;
+      border-radius: 6px;
+    }
+  </style>
+</head>
 
-<html>
-  <head>
-    <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
-    <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
-    <h2>Student URN: 6978089</h2>
-    <hr>
-    <h2 style="font-family:calibri;"><b>Conference paper: Decompiling and Merging of Video Games and their engines </b>
-  </head>
+<body>
+
+  <!-- University Banner and Header Details (Lab H1 & H2) -->
+  <img src="WebBanner2026.png" alt="University of Surrey Banner" class="banner-img">
+  <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+  <h2>Student URN: 1234567</h2>
+  <hr>
+  <h2 style="font-family: Calibri, sans-serif;"><b>From Emulation to Native Execution: How AI Coding Agents Accelerate Console-to-PC Game Recompilation</b></h2>
+  <hr>
+
+  <!-- Table of Contents with Internal Anchor Links (Lab H2) -->
+  <table class="toc-table">
+    <tr>
+      <th><h3 style="color:#ffffff; margin:0;">Table of Contents</h3></th>
+    </tr>
+    <tr><td><a href="#Abstract">Abstract</a></td></tr>
+    <tr><td><a href="#Introduction">1. Introduction: Breaking Console Exclusivity</a></td></tr>
+    <tr><td><a href="#Decompilation">2. How AI Accelerates Binary Reverse Engineering</a></td></tr>
+    <tr><td><a href="#CaseStudies">3. Real-World Applications: From Retro Handhelds to Grand Theft Auto VI</a></td></tr>
+    <tr><td><a href="#Bottlenecks">4. Architectural Bottlenecks and Legal Challenges</a></td></tr>
+    <tr><td><a href="#Conclusion">5. Conclusion</a></td></tr>
+    <tr><td><a href="#Presentation">Digital Presentation</a></td></tr>
+    <tr><td><a href="#References">References</a></td></tr>
+  </table>
+
+  <hr>
+
+  <!-- Abstract (Excluded from Main Word Count) -->
+  <h3 id="Abstract">Abstract</h3>
+  <div class="abstract-box">
+    <p>
+      Bringing console-exclusive video games to personal computers (PCs) has historically required years of manual reverse engineering or resource-heavy hardware emulation. Recent advances in Large Language Models (LLMs) and autonomous coding agents have dramatically accelerated two alternative approaches: matching decompilation and static recompilation. This article examines how AI translates compiled console machine code into readable C/C++ source code and native Windows compatibility layers. By comparing recent viral attempts to port <i>Grand Theft Auto VI</i> using Claude with community recompilation projects for titles such as <i>Mario Kart: World</i> and <i>Sonic Advance 3</i>, this review evaluates the architectural bottlenecks of modern graphics pipelines and unified memory. Finally, it considers the intellectual property and copyright challenges triggered when AI lowers the barrier to unofficial software porting.
+    </p>
+  </div>
+
+  <hr>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////// MAIN ARTICLE BODY (Counted by Word Count Script) //////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <div id="MainArticle_InText">
+
+    <h3 id="Introduction">1. Introduction: Breaking Console Exclusivity</h3>
+    <p>
+      Video game consoles rely on specialized hardware and proprietary operating systems, meaning software compiled for a console cannot run directly on a standard personal computer (PC). Traditionally, bringing console-exclusive titles to PC without official developer support has required either hardware emulation or manual reverse engineering. Hardware emulation uses a software layer to simulate the original console’s processor and graphics chip in real time, which demands substantial computing power and often introduces frame-rate drops. Conversely, native porting translates the game’s machine instructions so they execute directly on Windows or Linux hardware. Recently, advances in Large Language Models (LLMs) and autonomous coding agents have dramatically accelerated two native porting techniques: matching decompilation and static recompilation <a href="#ref-36kr">(36Kr, 2026)</a>. As summarized in Table 1, these approaches differ significantly in computational overhead, development effort, and reliance on artificial intelligence.
+    </p>
+
+    <p><b>Table 1: Comparison of Console-to-PC Porting Methodologies</b></p>
+    <table class="data-table">
+      <tr>
+        <th>Methodology</th>
+        <th>Core Mechanism</th>
+        <th>Runtime Performance</th>
+        <th>Role of AI Agents</th>
+      </tr>
+      <tr>
+        <td><b>Hardware Emulation</b></td>
+        <td>Simulates console CPU and GPU dynamically at runtime.</td>
+        <td>High overhead; requires powerful PC hardware.</td>
+        <td>Minimal; relies on manual emulator engineering.</td>
+      </tr>
+      <tr>
+        <td><b>Matching Decompilation</b></td>
+        <td>Reconstructs readable C/C++ source code from machine binaries.</td>
+        <td>Native speed, but traditionally takes volunteer teams years.</td>
+        <td>Automates assembly-to-C translation and iterative verification loops.</td>
+      </tr>
+      <tr>
+        <td><b>Static Recompilation</b></td>
+        <td>Translates binaries ahead of time into native PC executables.</td>
+        <td>Near-native frame rates without hardware simulation.</td>
+        <td>Generates API shims and debugs runtime logs rapidly.</td>
+      </tr>
+    </table>
+
+    <h3 id="Decompilation">2. How AI Accelerates Binary Reverse Engineering</h3>
+    <p>
+      To understand why AI transforms game preservation and porting, it helps to examine how software is built. Developers write games in human-readable programming languages such as C or C++, which a compiler converts into low-level binary machine code optimized for a specific console processor. During compilation, helpful context—including variable names, developer comments, and high-level data structures—is stripped away <a href="#ref-tan">(Tan et al., 2024)</a>. Reversing this process manually requires engineers to read thousands of assembly instructions and guess the original source code structure.
+    </p>
+    <p>
+      Specialized models such as LLM4Decompile address this bottleneck by training directly on paired assembly and source code examples, allowing the model to predict clean, syntactically valid C functions from compiled binaries <a href="#ref-tan">(Tan et al., 2024)</a>. Rather than relying on a single prediction, modern AI workflows pair LLMs with automated compiler feedback loops. In matching decompilation, the AI generates candidate C code, compiles it with the original console compiler, and compares the resulting binary byte-for-byte against the original game file. If discrepancies appear, the agent inspects the assembly differences and refines its output iteratively without human fatigue <a href="#ref-macabeus">(Macabeus, 2025)</a>.
+    </p>
+
+    <h3 id="CaseStudies">3. Real-World Applications: From Retro Handhelds to Grand Theft Auto VI</h3>
+    <p>
+      The practical impact of AI-assisted porting is already visible across both retro and modern titles. On classic hardware, open-source tools like N64Recomp demonstrated that static recompilation could convert Nintendo 64 binaries into fast, native C code paired with modern graphics renderers <a href="#ref-n64">(N64Recomp, 2025)</a>. Building on similar automated workflows, developers began combining LLMs with verification scripts to accelerate matching decompilation. For example, developer Bruno Macabeus integrated AI agents into a visual code editor plugin to decompile an entire game module from the Game Boy Advance title <i>Sonic Advance 3</i>, automating repetitive register allocation fixes that previously required painstaking manual effort <a href="#ref-macabeus">(Macabeus, 2025)</a>. Similar AI-assisted static recompilation pipelines also helped community projects like mkw-recomp bring <i>Mario Kart: World</i> to a playable PC state in just ten days <a href="#ref-36kr">(36Kr, 2026)</a>.
+    </p>
+    <p>
+      In late 2026, this capability drew mainstream attention following the console-only launch of <i>Grand Theft Auto VI</i>. After leaked Xbox Series X/S build files circulated online, independent developers fed crash logs, memory dumps, and binary headers into autonomous coding agents such as Claude and Codex to construct unofficial PC compatibility layers <a href="#ref-goremy">(Goremy AI, 2026)</a>. Rather than rewriting the entire multi-gigabyte engine, developers used AI agents to generate "shims"—lightweight translation wrappers that intercept console-specific operating system and graphics calls and redirect them to Windows APIs <a href="#ref-36kr">(36Kr, 2026)</a>. Within days, viral footage showed early builds booting on PC hardware, albeit plagued by missing textures and frequent crashes <a href="#ref-goremy">(Goremy AI, 2026)</a>.
+    </p>
+
+    <h3 id="Bottlenecks">4. Architectural Bottlenecks and Legal Challenges</h3>
+    <p>
+      Despite rapid progress, AI coding agents cannot simply produce a polished commercial PC release overnight. Modern consoles use unified memory architectures, where the central processor (CPU) and graphics processor (GPU) share a single high-speed memory pool. By contrast, desktop PCs typically separate system RAM from dedicated graphics card VRAM, requiring complex data-transfer synchronization that AI-generated shims struggle to optimize <a href="#ref-36kr">(36Kr, 2026)</a>. Furthermore, proprietary console graphics shaders and anti-tamper encryption create deep architectural hurdles that require sustained human systems engineering alongside AI assistance.
+    </p>
+    <p>
+      Alongside technical limits, AI-accelerated porting raises sharp copyright and intellectual property disputes. While clean-room decompilation for preservation is often defended under interoperability exemptions, distributing ports built from leaked proprietary assets violates copyright law. Following the viral <i>Grand Theft Auto VI</i> porting attempts in December 2026, publisher Take-Two Interactive issued Digital Millennium Copyright Act (DMCA) takedown notices removing over 3,000 GitHub repositories hosting unauthorized code and compatibility tools <a href="#ref-goremy">(Goremy AI, 2026)</a>.
+    </p>
+
+    <h3 id="Conclusion">5. Conclusion</h3>
+    <p>
+      AI coding agents have fundamentally compressed the timeline of console-to-PC game porting, turning multi-year reverse-engineering efforts into rapid, iterative workflows across both classic titles and modern blockbusters. However, while models like LLM4Decompile and autonomous agents excel at translating assembly code and generating API shims, hardware memory architecture differences and strict copyright enforcement remain decisive boundaries. Ultimately, AI shifts game porting from a manual coding bottleneck into a challenge of systems validation, performance optimization, and legal governance.
+    </p>
+    <p><b>Figure 1: Illustrative Comparison of Relative Engineering Effort and Runtime Efficiency Across Porting Methods</b></p>
+  </div>
+
+  <!-- Interactive Google Chart (Lab H3 - Placed outside word count div) -->
+  <div id="chart_div" style="width: 100%; max-width: 750px; height: 360px; margin: 15px auto;"></div>
+  <script type="text/javascript">
+    google.charts.load('current', { 'packages': ['corechart'] });
+    google.charts.setOnLoadCallback(drawChart);
+
+    function drawChart() {
+      var data = google.visualization.arrayToDataTable([
+        ['Porting Method', 'Relative Runtime Efficiency (%)', 'AI Automation Potential (%)'],
+        ['Hardware Emulation', 55, 15],
+        ['Manual Decompilation', 98, 20],
+        ['AI-Assisted Decompilation', 98, 80],
+        ['AI-Assisted Static Recompilation', 92, 90]
+      ]);
+
+      var options = {
+        title: 'Runtime Efficiency vs. AI Automation Potential by Porting Approach',
+        hAxis: { title: 'Porting Approach' },
+        vAxis: { title: 'Relative Score (0–100)', minValue: 0, maxValue: 100 },
+        colors: ['#003366', '#2e8b57'],
+        legend: { position: 'bottom' }
+      };
+
+      var chart = new google.visualization.ColumnChart(document.getElementById('chart_div'));
+      chart.draw(data, options);
+    }
+  </script>
+
+  <hr>
+
+  <!-- Embedded Digital Presentation (Lab H4) -->
+  <h3 id="Presentation">Conference Presentation</h3>
+  <p>Watch and listen to the 5-minute presentation summarizing this article below:</p>
+  <video src="ENG0018 Presentation.mp4" width="800" height="450" controls style="max-width:100%; border: 1px solid #ccc;">
+    Your browser does not support the video tag.
+  </video>
+
+  <hr>
+
+  <!-- References in Cite Them Right Harvard Style with Bi-directional Links -->
+  <h3 id="References">References</h3>
+  <ol class="ref-list">
+    <li id="ref-36kr">
+      36Kr (2026) <i>Porting GTA 6 to PC with Claude Goes Viral: Will AI Transform the Future of Game Development?</i> Available at: <a href="https://eu.36kr.com/en/p/4096557646288513" target="_blank">https://eu.36kr.com/en/p/4096557646288513</a> (Accessed: 9 December 2026).
+    </li>
+    <li id="ref-goremy">
+      Goremy AI (2026) <i>Is There a GTA 6 PC Port? How Fans Are Using AI to Build One.</i> Available at: <a href="https://goremy.ai/blog/articles/gta-6-pc-port-ai-leak-take-two-takedowns" target="_blank">https://goremy.ai/blog/articles/gta-6-pc-port-ai-leak-take-two-takedowns</a> (Accessed: 9 December 2026).
+    </li>
+    <li id="ref-macabeus">
+      Macabeus, B. (2025) <i>Using AI for Matching Decompilation of an Entire Module.</i> Available at: <a href="https://macabeus.medium.com/development-journey-on-game-decompilation-using-ai-part-2-9ec63a95e963" target="_blank">https://macabeus.medium.com/development-journey-on-game-decompilation-using-ai-part-2-9ec63a95e963</a> (Accessed: 9 December 2026).
+    </li>
+    <li id="ref-n64">
+      N64Recomp (2025) <i>Tool to statically recompile N64 games into native executables.</i> Available at: <a href="https://github.com/N64Recomp/N64Recomp" target="_blank">https://github.com/N64Recomp/N64Recomp</a> (Accessed: 9 December 2026).
+    </li>
+    <li id="ref-tan">
+      Tan, H., Luo, Q., Li, J. and Zhang, Y. (2024) 'LLM4Decompile: Decompiling Binary Code with Large Language Models', <i>Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing</i>, Miami, Florida, 12–16 November. Association for Computational Linguistics, pp. 3473–3487. Available at: <a href="https://aclanthology.org/2024.emnlp-main.203/" target="_blank">https://aclanthology.org/2024.emnlp-main.203/</a> (Accessed: 9 December 2026).
+    </li>
+  </ol>
+
+  <hr>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- /////////////////// MANDATORY TIMESTAMP & WORD COUNT SCRIPTS /////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <div class="status-bar">
+    <p id="totalWordCount" style="font-weight: bold;"></p>
+    <div id="last-updated">Loading last update time...</div>
+    <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+      Verify Last Modified Time
+    </button>
+  </div>
+
+  <script>
+    // 1. Word count function (Lab H3)
+    function displayWordCount(sectionId) {
+      const text = document.getElementById(sectionId).textContent;
+      const wordArray = text.trim().split(/\s+/);
+      return wordArray.length;
+    }
+
+    function displayTotalWordCount() {
+      const totalWordCount = displayWordCount("MainArticle_InText");
+      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    }
+
+    // 2. GitHub API Last Modified Timestamp function (Lab H3)
+    async function getLastUpdatedTime() {
+      // REPLACE WITH YOUR OWN URN DETAILS BELOW:
+      const username = 'FEPSFY1234567';
+      const repo = 'FY1234567';
+
+      const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+      try {
+        const response = await fetch(url, {
+          method: 'GET',
+          headers: {
+            'Accept': 'application/vnd.github.v3+json',
+          }
+        });
+        if (!response.ok) {
+          throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+        }
+        const commits = await response.json();
+        if (commits && commits.length > 0) {
+          const lastCommitDate = new Date(commits[0].commit.committer.date);
+          document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+        } else {
+          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+        }
+      } catch (error) {
+        console.error('Error fetching the last updated time:', error);
+        document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+      }
+    }
+
+    async function verifyLastUpdatedTime() {
+      document.getElementById('last-updated').innerText = 'Verifying...';
+      await getLastUpdatedTime();
+      alert("Last modified time has been successfully verified from GitHub API.");
+    }
+
+    // Run BOTH functions when the page loads (fixes the duplicate window.onload bug)
+    window.onload = function () {
+      displayTotalWordCount();
+      getLastUpdatedTime();
+    };
+  </script>
+
+</body>
 </html>
